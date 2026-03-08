@@ -41,7 +41,7 @@ def load_data():
 df_uhi, df_area, df_imp = load_data()
 
 # Palet Warna Global (Konsisten dengan Jurnal)
-color_map = {'Built-up': '#e74c3c', 'Vegetation': '#2ecc71', 'Water': '#3498db'}
+color_map = {'Built-Up': '#e74c3c', 'Vegetation': '#2ecc71', 'Water': '#3498db'}
 
 # ==========================================
 # 3. KENDALI NAVIGASI (SIDEBAR)
@@ -68,9 +68,9 @@ if menu == "📊 Ringkasan Eksekutif":
     st.markdown("Platform intelijen geospasial berbasis *Machine Learning* untuk pemantauan krisis mikroklimat.")
     
     # Ekstraksi Dinamis dari Data
-    suhu_b = df_uhi[df_uhi['Class'] == 'Built-up']['Temperature (°C)'].values[0]
+    suhu_b = df_uhi[df_uhi['Class'] == 'Built-Up']['Temperature (°C)'].values[0]
     suhu_v = df_uhi[df_uhi['Class'] == 'Vegetation']['Temperature (°C)'].values[0]
-    luas_b = df_area[df_area['Class'] == 'Built-up']['Area (Ha)'].values[0]
+    luas_b = df_area[df_area['Class'] == 'Built-Up']['Area (Ha)'].values[0]
     total_luas = df_area['Area (Ha)'].sum()
     
     col1, col2, col3 = st.columns(3)
